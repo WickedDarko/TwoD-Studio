@@ -1,4 +1,4 @@
-# TwoD Studio (`kinema2d`) — Library Asset & Auto-Rig Creation Specification
+# TwoD Studio — Library Asset & Auto-Rig Creation Specification
 
 This specification defines the anatomical part naming rules, canvas dimensions, bone pivot coordinates (`anchorX`, `anchorY`), Z-index layering, Dual-Head (`head` vs. `head_blank` + Facial Sub-Rig) conventions, and custom bone matching rules for **TwoD Studio** across Android and Windows Workstation builds.
 
